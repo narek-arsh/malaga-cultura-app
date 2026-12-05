@@ -14,7 +14,7 @@
     "status": "scheduled",
     "all_day": true,
     "source": "scraper",
-    "last_seen_at": "2026-12-04T04:52:29.204231+00:00",
+    "last_seen_at": "2026-12-05T12:44:54.033249+00:00",
     "schema_version": "1"
   },
   {
@@ -31,12 +31,12 @@
     "all_day": false,
     "status": "scheduled",
     "source": "manual",
-    "last_seen_at": "2026-12-04T04:52:29.204284+00:00",
+    "last_seen_at": "2026-12-05T12:44:54.033304+00:00",
     "schema_version": "1",
     "id": "4f0148b362dfaa169e1a16fe40a869d53b2ec9a7"
   },
   {
-    "id": "b89d3b0b09e8a1d2616e65cc8818f93a851c286d",
+    "id": "207efe14544d0518a261fec00cedd616a0048c85",
     "type": "exhibition",
     "title": "Munch-Picasso",
     "description": null,
@@ -46,11 +46,11 @@
     "city": "Málaga",
     "url": "https://www.museopicassomalaga.org/exposiciones/munch-picasso",
     "date_start": "2026-10-30",
-    "date_end": "2027-02-28",
+    "date_end": "2027-03-01",
     "status": "scheduled",
     "all_day": true,
     "source": "scraper",
-    "last_seen_at": "2026-12-04T04:52:29.204258+00:00",
+    "last_seen_at": "2026-12-05T12:44:54.033275+00:00",
     "schema_version": "1"
   },
   {
@@ -68,7 +68,7 @@
     "status": "scheduled",
     "all_day": true,
     "source": "scraper",
-    "last_seen_at": "2026-12-04T04:52:29.204265+00:00",
+    "last_seen_at": "2026-12-05T12:44:54.033282+00:00",
     "schema_version": "1"
   },
   {
@@ -86,7 +86,7 @@
     "status": "scheduled",
     "all_day": true,
     "source": "scraper",
-    "last_seen_at": "2026-12-04T04:52:29.204270+00:00",
+    "last_seen_at": "2026-12-05T12:44:54.033289+00:00",
     "schema_version": "1"
   },
   {
@@ -104,7 +104,7 @@
     "status": "scheduled",
     "all_day": true,
     "source": "scraper",
-    "last_seen_at": "2026-12-04T04:52:29.204276+00:00",
+    "last_seen_at": "2026-12-05T12:44:54.033295+00:00",
     "schema_version": "1"
   }
 ]
