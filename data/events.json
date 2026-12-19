@@ -14,7 +14,7 @@
     "status": "scheduled",
     "all_day": true,
     "source": "scraper",
-    "last_seen_at": "2026-12-18T10:08:27.974874+00:00",
+    "last_seen_at": "2026-12-19T09:42:55.505078+00:00",
     "schema_version": "1"
   },
   {
@@ -31,7 +31,7 @@
     "all_day": false,
     "status": "scheduled",
     "source": "manual",
-    "last_seen_at": "2026-12-18T10:08:27.974927+00:00",
+    "last_seen_at": "2026-12-19T09:42:55.505144+00:00",
     "schema_version": "1",
     "id": "4f0148b362dfaa169e1a16fe40a869d53b2ec9a7"
   },
@@ -50,7 +50,7 @@
     "status": "scheduled",
     "all_day": true,
     "source": "scraper",
-    "last_seen_at": "2026-12-18T10:08:27.974900+00:00",
+    "last_seen_at": "2026-12-19T09:42:55.505105+00:00",
     "schema_version": "1"
   },
   {
@@ -68,7 +68,7 @@
     "status": "scheduled",
     "all_day": true,
     "source": "scraper",
-    "last_seen_at": "2026-12-18T10:08:27.974908+00:00",
+    "last_seen_at": "2026-12-19T09:42:55.505115+00:00",
     "schema_version": "1"
   },
   {
@@ -86,7 +86,7 @@
     "status": "scheduled",
     "all_day": true,
     "source": "scraper",
-    "last_seen_at": "2026-12-18T10:08:27.974914+00:00",
+    "last_seen_at": "2026-12-19T09:42:55.505124+00:00",
     "schema_version": "1"
   },
   {
@@ -104,7 +104,7 @@
     "status": "scheduled",
     "all_day": true,
     "source": "scraper",
-    "last_seen_at": "2026-12-18T10:08:27.974922+00:00",
+    "last_seen_at": "2026-12-19T09:42:55.505136+00:00",
     "schema_version": "1"
   }
 ]
